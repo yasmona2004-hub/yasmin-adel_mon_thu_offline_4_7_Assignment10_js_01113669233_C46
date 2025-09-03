@@ -1,0 +1,73 @@
+body{
+    background-color: #FFF5F2;
+    color: #064232;
+}
+h1{
+    color: #064232;
+    font-family:"Pacifico", cursive ;
+    font-weight: 500;
+    font-size: 50px;
+    position: relative;
+    display: inline-block;
+    
+}
+h1::after{
+position: absolute;
+content: "";
+ width: 100%;
+    height: 25%;
+    left: 0;
+    bottom: 10px;
+    background-color: #F5BABB;
+    
+    transition: height 350ms;
+    z-index: -1;
+}
+h1:hover::after{
+    height: 50%;
+}
+h2{
+    font-family: "Righteous", sans-serif;
+    background-image: linear-gradient(to right, #064232, #568F87);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 25px;
+    font-weight: 500;
+}
+hr{
+    color: #064232;
+    border-top:double;
+}
+.font{
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "PT Sans Caption", sans-serif;
+}
+.btn-col{
+    background-color: #064232;
+    color:white;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: #568F87;
+    color: #FFF5F2;
+}
+.btn-delete{
+    background-color: #d27f81;
+    color: white;
+    font-weight: bold;
+}
+.box{
+    width: fit-content;
+    top: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+    
+}
+.box button{
+    background-color: white;
+    border: 0;
+}
+.bg{
+    background-color:rgba(0, 0, 0, 0.7) ;
+}
